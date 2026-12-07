@@ -43,7 +43,7 @@ def run():
 
   info('*** Network ready. Opening CLI...\n')
   CLI(net)
-  net.stop()
+  #net.stop()
 
 
 if __name__ == '__main__':
